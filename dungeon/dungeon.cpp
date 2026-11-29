@@ -3,7 +3,7 @@
 #include <random>
 
 dungeon::dungeon(int r, int c) : rows(r), cols(c) {
-    generate();
+    generate(1, 3);
 }
 
 void dungeon::generate(int floor, int maxFloor){
@@ -18,7 +18,7 @@ void dungeon::generate(int floor, int maxFloor){
         placeRooms(static_cast<int>(roomType::Enemy), 12); // place 10 enemy rooms
         placeRooms(static_cast<int>(roomType::Trap), 10); // place 5 trap rooms
         placeRooms(static_cast<int>(roomType::Loot), 15); // place 5 loot rooms
-        placeRooms(static_cast<int>(roomType::Stairs),1); //pace 1 stairs room
+        rooms[rows - 1][cols - 1] = roomType::Stairs;
     } else{
         placeRooms(static_cast<int>(roomType::Boss), 1); // place 1 boss room
     }

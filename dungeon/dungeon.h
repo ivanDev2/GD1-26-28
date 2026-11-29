@@ -28,7 +28,7 @@ private:
     void placeRooms(int type, int count); // method to generate the dungeon layout
 
 public:
-    dungeon(int r=7, int c=8);
+    dungeon(int r=5, int c=6);
     ~dungeon() = default;
 
     void generate(int floor, int maxFloor); // method to generate the dungeon layout

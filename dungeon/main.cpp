@@ -103,7 +103,7 @@ int main() {
     p.randomLuck();
     p.PrintStats();
 
-    dungeon dungeon(7, 8);
+    dungeon dungeon(5, 6);
 
     static std::random_device rd;
     static std::mt19937 gen(rd());
