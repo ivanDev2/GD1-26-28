@@ -216,6 +216,8 @@ int main() {
                 currentFloor++;
                 dungeon.generate(currentFloor, maxFloor);
                 p.setPosition(0, 0);
+                std::cout << "You’ve found the stairs and are moving on to the next floor!\n";
+                break;
             }
             case roomType::Boss:
             {

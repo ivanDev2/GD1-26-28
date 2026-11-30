@@ -15,9 +15,9 @@ void dungeon::generate(int floor, int maxFloor){
     rooms[rows - 1][cols - 1] = roomType::Exit;
 
     if(floor < maxFloor){
-        placeRooms(static_cast<int>(roomType::Enemy), 12); // place 10 enemy rooms
-        placeRooms(static_cast<int>(roomType::Trap), 10); // place 5 trap rooms
-        placeRooms(static_cast<int>(roomType::Loot), 15); // place 5 loot rooms
+        placeRooms(static_cast<int>(roomType::Enemy), 10); // place 10 enemy rooms
+        placeRooms(static_cast<int>(roomType::Trap), 7); // place 5 trap rooms
+        placeRooms(static_cast<int>(roomType::Loot), 6); // place 5 loot rooms
         rooms[rows - 1][cols - 1] = roomType::Stairs;
     } else{
         placeRooms(static_cast<int>(roomType::Boss), 1); // place 1 boss room
