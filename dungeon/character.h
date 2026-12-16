@@ -64,6 +64,7 @@ public:
     void randomSpeed();   // method to generate random speed
     void randomLuck();    // method to generate a random luck value
     void PrintStats();    // print player stats
+    void printStory(); //print the title and the story of the game
 
     // for the position of the player
     int getX() const { return posX; }

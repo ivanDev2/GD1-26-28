@@ -77,7 +77,7 @@ void player::randomLuck()
     luck = dis(gen);
 }
 
-void player::PrintStats()
+void player::printStory()
 {
     std::cout << "======================================================================================================================================================================================================" << std::endl;
     std::cout << "                                                                                                   Welcome to:                                                                                        "  << std::endl;
@@ -90,6 +90,10 @@ void player::PrintStats()
     std::cout << "Check your gear and press onward; to make it out alive, you must bring him down." << std::endl;
     std::cout << "                                                                                                                                                                                                      " << std::endl;
     std::cout << "------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------" << std::endl;
+}
+
+void player::PrintStats()
+{
     std::cout << "Player Stats:\n";
     std::cout << "Name: " << name << "\n";
     std::cout << "HP: " << HP << "/" << maxHP << "\n";
